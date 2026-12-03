@@ -1,0 +1,5 @@
+method,strict_macro_f1_mean,strict_macro_f1_std,matched_macro_f1_mean,bal_acc_mean,overall_acc_mean,short_stay_f1_mean,boundary_3s_acc_mean,rare_room_recall_mean,jump_rate_mean
+Abl_6_Raw_Argmax,0.4368,0.0491,0.4605,0.4657,0.6363,0.4833,0.4236,0.3297,0.0907
+Abl_7_Std_HMM_T1,0.4296,0.0513,0.4608,0.458,0.6385,0.4773,0.4216,0.3132,0.0714
+Method_A_TempScaled_HMM,0.4243,0.044,0.4543,0.4565,0.6414,0.4853,0.4317,0.3039,0.0667
+Method_B_Online_Causal_HSMM,0.4391,0.0614,0.4725,0.4819,0.6382,0.459,0.4102,0.3633,0.0527

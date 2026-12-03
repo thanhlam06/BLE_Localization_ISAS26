@@ -1,0 +1,8 @@
+{
+  "H_room_bits": 2.545,
+  "n_rooms": 22,
+  "boundary_3s_fraction_pct": 7.69,
+  "markov_self_transition_prob": 0.9865,
+  "open_set_frames_total": 79,
+  "theoretical_max_lodo_macro_f1_due_to_openset": 0.969
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "UJIIndoorLoc",
+  "uci_id": 310,
+  "archive_url": "https://archive.ics.uci.edu/static/public/310/ujiindoorloc.zip",
+  "n_waps": 520,
+  "missing_sentinel": 100.0,
+  "rssi_fill_dbm": -110.0,
+  "tasks": {
+    "task_a": "official_ipin2015_building_floor_13classes",
+    "task_b": "chronological_80_20_spaceid_203aligned_rooms"
+  },
+  "training": {
+    "epochs": 35,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "dropout": 0.25,
+    "logit_clip_M": 10.0,
+    "sce_alpha": 0.1,
+    "sce_beta": 1.0,
+    "seeds": [42, 102, 202, 302, 402]
+  }
+}

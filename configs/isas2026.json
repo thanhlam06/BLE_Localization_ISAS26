@@ -1,0 +1,34 @@
+{
+  "dataset": "ISAS_2026",
+  "protocol": "strict_4fold_lodo_zero_leakage",
+  "days": ["2023-04-10", "2023-04-11", "2023-04-12", "2023-04-13"],
+  "n_beacons": 23,
+  "rssi_fill_dbm": -110.0,
+  "seq_len_sec": 10,
+  "short_branch_sec": 3,
+  "high_drift_beacons": ["B08", "B21", "B04", "B18"],
+  "anchor_beacons": ["B14", "B23", "B15", "B16"],
+  "short_stay_rooms": ["515", "508", "511", "523", "520", "502", "501"],
+  "open_set_by_day": {
+    "2023-04-12": "503",
+    "2023-04-13": "510"
+  },
+  "training": {
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "dropout": 0.25,
+    "logit_clip_M": 10.0,
+    "sce_alpha": 0.1,
+    "sce_beta": 1.0,
+    "seeds_explore": [42, 102, 202],
+    "seeds_final": [42, 102, 202, 302, 402]
+  },
+  "hsmm": {
+    "d_max_sec": 120,
+    "max_gap_sec": 5,
+    "trans_smooth": 0.5
+  }
+}

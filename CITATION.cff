@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental framework, please cite it using the metadata below."
+type: software
+title: "RCL-Net v2 / RCL-HSMM: Strictly Causal, Noise-Resilient Indoor Localization"
+authors:
+  - family-names: "Do"
+    given-names: "Huynh Thanh Lam"
+version: "2.0.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/thanhlam06/BLE_Localization_ISAS26"
+keywords:
+  - indoor-localization
+  - ble-fingerprinting
+  - wifi-fingerprinting
+  - causal-gru
+  - hidden-semi-markov-model
+  - symmetric-cross-entropy
+  - open-set-recognition
+  - edge-ai

@@ -1,0 +1,7 @@
+dataset,comparison,metric,mean_diff,paired_t,paired_t_p,wilcoxon_W,wilcoxon_p,wins
+UJI_TaskA_BuildingFloor,UJI_3_Concat1040_SCE_Clip vs UJI_0_Raw520_CE,macro_f1,0.0195,2.735,0.05218637097151065,0.0,0.0625,5
+UJI_TaskA_BuildingFloor,UJI_2_Concat1040_CE vs UJI_0_Raw520_CE,macro_f1,0.0117,1.626,0.17936899257268954,3.0,0.3125,3
+UJI_TaskA_BuildingFloor,UJI_1_Mask520_CE vs UJI_0_Raw520_CE,macro_f1,-0.0367,-6.662,0.0026376145700778915,0.0,0.0625,0
+UJI_TaskB_SpaceID_Chrono,UJI_3_Concat1040_SCE_Clip vs UJI_0_Raw520_CE,macro_f1,0.0084,1.031,0.3609430171188127,3.0,0.3125,3
+UJI_TaskB_SpaceID_Chrono,UJI_2_Concat1040_CE vs UJI_0_Raw520_CE,macro_f1,0.0165,2.001,0.11601507675206768,2.0,0.1875,4
+UJI_TaskB_SpaceID_Chrono,UJI_1_Mask520_CE vs UJI_0_Raw520_CE,macro_f1,-0.0173,-3.646,0.02185179403327193,0.0,0.0625,0

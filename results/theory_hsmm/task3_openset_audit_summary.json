@@ -1,0 +1,126 @@
+{
+  "503": {
+    "test_day": "2023-04-12",
+    "n_ood_frames": 44,
+    "active_beacons_mean": 1.977,
+    "active_beacons_median": 1.0,
+    "frac_single_beacon_frames": 0.5455,
+    "top5_detected_beacons": [
+      [
+        "B16",
+        0.5227
+      ],
+      [
+        "B17",
+        0.4318
+      ],
+      [
+        "B05",
+        0.25
+      ],
+      [
+        "B03",
+        0.1818
+      ],
+      [
+        "B02",
+        0.1591
+      ]
+    ],
+    "top5_cosine_similar_seen_rooms": [
+      [
+        "502",
+        0.8919,
+        0.9061
+      ],
+      [
+        "517",
+        0.8674,
+        0.8719
+      ],
+      [
+        "516",
+        0.8664,
+        0.8862
+      ],
+      [
+        "505",
+        0.8653,
+        0.9105
+      ],
+      [
+        "513",
+        0.5449,
+        0.5711
+      ]
+    ],
+    "ood_energy_mean": -1.14,
+    "id_energy_mean": -6.206,
+    "energy_separation_gap": 5.066,
+    "ood_msp_mean": 0.8109,
+    "id_msp_mean": 0.9752,
+    "frac_ood_false_confident_MSP_gt_090": 0.5409
+  },
+  "510": {
+    "test_day": "2023-04-13",
+    "n_ood_frames": 35,
+    "active_beacons_mean": 1.686,
+    "active_beacons_median": 1.0,
+    "frac_single_beacon_frames": 0.5429,
+    "top5_detected_beacons": [
+      [
+        "B21",
+        0.5143
+      ],
+      [
+        "B22",
+        0.4857
+      ],
+      [
+        "B20",
+        0.3143
+      ],
+      [
+        "B11",
+        0.1429
+      ],
+      [
+        "B10",
+        0.0857
+      ]
+    ],
+    "top5_cosine_similar_seen_rooms": [
+      [
+        "511",
+        0.7851,
+        0.7971
+      ],
+      [
+        "522",
+        0.7615,
+        0.7731
+      ],
+      [
+        "523",
+        0.6307,
+        0.6368
+      ],
+      [
+        "hallway",
+        0.6075,
+        0.6114
+      ],
+      [
+        "520",
+        0.4782,
+        0.4666
+      ]
+    ],
+    "ood_energy_mean": -4.791,
+    "id_energy_mean": -5.643,
+    "energy_separation_gap": 0.852,
+    "ood_msp_mean": 0.9687,
+    "id_msp_mean": 0.9598,
+    "frac_ood_false_confident_MSP_gt_090": 0.92
+  }
+}
