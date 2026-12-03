@@ -1,0 +1,17 @@
+comparison,metric,mean_diff,paired_t,paired_t_p,wilcoxon_W,wilcoxon_p,wins_gt0,losses_lt0
+Method_A_TempScaled_HMM vs Abl_6_Raw_Argmax,closed_macro_f1,-0.0125,-2.824,0.010829863266695978,45.5,0.026317969768638275,6,14
+Method_A_TempScaled_HMM vs Abl_6_Raw_Argmax,matched_macro_f1,-0.0061,-1.275,0.217559520546963,89.0,0.8092039689931078,12,7
+Method_A_TempScaled_HMM vs Abl_6_Raw_Argmax,short_stay_f1,0.002,0.282,0.7807964654841802,102.0,0.9272785186767578,9,11
+Method_A_TempScaled_HMM vs Abl_6_Raw_Argmax,jump_rate,-0.024,-8.72,4.552782312564698e-08,0.0,1.9073486328125e-06,0,20
+Method_A_TempScaled_HMM vs Abl_7_Std_HMM_T1,closed_macro_f1,-0.0053,-1.361,0.18958404737133772,75.0,0.2773551940917969,8,12
+Method_A_TempScaled_HMM vs Abl_7_Std_HMM_T1,matched_macro_f1,-0.0065,-1.511,0.1472246756655951,76.0,0.2788811861719598,9,11
+Method_A_TempScaled_HMM vs Abl_7_Std_HMM_T1,short_stay_f1,0.0081,1.356,0.19086324588778883,87.0,0.5216732025146484,10,10
+Method_A_TempScaled_HMM vs Abl_7_Std_HMM_T1,jump_rate,-0.0047,-1.546,0.13854893390833017,65.0,0.13528882699854825,5,15
+Method_B_Online_Causal_HSMM vs Abl_6_Raw_Argmax,closed_macro_f1,0.0023,0.428,0.6733443690365799,90.0,0.5958194732666016,13,7
+Method_B_Online_Causal_HSMM vs Abl_6_Raw_Argmax,matched_macro_f1,0.012,2.904,0.009098300327565837,34.0,0.006389617919921875,15,5
+Method_B_Online_Causal_HSMM vs Abl_6_Raw_Argmax,short_stay_f1,-0.0243,-2.315,0.031974667327117755,52.0,0.04844093322753906,6,14
+Method_B_Online_Causal_HSMM vs Abl_6_Raw_Argmax,jump_rate,-0.038,-14.628,8.55245638992781e-12,0.0,1.9073486328125e-06,0,20
+Method_B_Online_Causal_HSMM vs Abl_7_Std_HMM_T1,closed_macro_f1,0.0095,1.765,0.0936652811901157,66.0,0.15364646911621094,13,7
+Method_B_Online_Causal_HSMM vs Abl_7_Std_HMM_T1,matched_macro_f1,0.0117,2.331,0.03091637462900529,45.0,0.023950576782226562,15,5
+Method_B_Online_Causal_HSMM vs Abl_7_Std_HMM_T1,short_stay_f1,-0.0183,-1.769,0.09300251464849686,63.0,0.11685576045191039,7,13
+Method_B_Online_Causal_HSMM vs Abl_7_Std_HMM_T1,jump_rate,-0.0187,-12.095,2.2668035936443837e-10,0.0,8.844915021211901e-05,0,20

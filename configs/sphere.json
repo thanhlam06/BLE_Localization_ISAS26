@@ -1,0 +1,21 @@
+{
+  "dataset": "SPHERE_SHIB",
+  "repo_url": "https://github.com/rymc/a-dataset-for-indoor-localization-using-a-smart-home-in-a-box",
+  "protocol": "calibration_15sessions_to_freeliving_strict_causal",
+  "gateways": ["bedroom", "kitchen", "living", "stairs"],
+  "rooms": ["bedroom", "kitchen", "livingroom", "stairs"],
+  "rssi_fill_dbm": -110.0,
+  "seq_len_sec": 10,
+  "training": {
+    "epochs": 40,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "dropout": 0.25,
+    "logit_clip_M": 10.0,
+    "sce_alpha": 0.1,
+    "sce_beta": 1.0,
+    "seeds": [42, 102, 202, 302, 402]
+  }
+}

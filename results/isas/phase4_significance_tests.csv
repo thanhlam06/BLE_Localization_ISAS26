@@ -1,0 +1,4 @@
+comparison,mean_diff,std_diff,paired_t_stat,paired_t_p,wilcoxon_W,wilcoxon_p,wins_out_of_20
+Abl_7 vs Abl_0 (CE Baseline),0.0281,0.03,4.1962,0.0004895148946245839,22.0,0.0010166168212890625,16
+Abl_7 vs Abl_4 (RCL-Net Baseline),0.0163,0.0253,2.8845,0.009496569230006526,29.0,0.0031528472900390625,16
+Abl_7 vs Abl_6 (Pre-Filter Dual-Scale),0.0001,0.0002,1.7749,0.0919383481307139,0.0,0.10880943004054568,3

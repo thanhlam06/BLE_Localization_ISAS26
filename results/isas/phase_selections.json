@@ -1,0 +1,32 @@
+{
+  "phase1_best_abc_id": "P1_C_Concat46",
+  "phase1_best_input_for_D": "concat46",
+  "phase1_winner_id": "P1_C_Concat46",
+  "phase1_winner_spec": {
+    "experiment_id": "P1_C_Concat46",
+    "arch": "rcl",
+    "input_mode": "concat46",
+    "oof_mode": "xgb_global",
+    "use_drift_dropout": false,
+    "use_class_weights": true,
+    "use_rce": true,
+    "use_logit_clip": true
+  },
+  "phase2_winner_id": "P2_C_OOF_BiGRU",
+  "phase2_winner_spec": {
+    "experiment_id": "P2_C_OOF_BiGRU",
+    "arch": "dual_scale",
+    "input_mode": "concat46",
+    "oof_mode": "bigru_classcond",
+    "use_drift_dropout": false,
+    "use_class_weights": true,
+    "use_rce": true,
+    "use_logit_clip": true
+  },
+  "phase3_inner_gammas": {
+    "2023-04-10": 0.8,
+    "2023-04-11": 0.8,
+    "2023-04-12": 0.2,
+    "2023-04-13": 0.5
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "inner_lodo_selected_params": {
+    "2023-04-10": {
+      "temp_hmm_T": 1.0,
+      "temp_hmm_gamma": 1.0,
+      "temp_hmm_inner_f1": 0.4547,
+      "hsmm_T": 5.0,
+      "hsmm_eta": 0.0,
+      "hsmm_tp": 1.0,
+      "hsmm_inner_f1": 0.4668
+    },
+    "2023-04-11": {
+      "temp_hmm_T": 5.0,
+      "temp_hmm_gamma": 1.0,
+      "temp_hmm_inner_f1": 0.369,
+      "hsmm_T": 2.0,
+      "hsmm_eta": 0.5,
+      "hsmm_tp": 1.0,
+      "hsmm_inner_f1": 0.3879
+    },
+    "2023-04-12": {
+      "temp_hmm_T": 1.0,
+      "temp_hmm_gamma": 0.5,
+      "temp_hmm_inner_f1": 0.4025,
+      "hsmm_T": 2.0,
+      "hsmm_eta": 0.5,
+      "hsmm_tp": 0.5,
+      "hsmm_inner_f1": 0.4174
+    },
+    "2023-04-13": {
+      "temp_hmm_T": 1.0,
+      "temp_hmm_gamma": 0.2,
+      "temp_hmm_inner_f1": 0.4232,
+      "hsmm_T": 2.0,
+      "hsmm_eta": 0.5,
+      "hsmm_tp": 1.0,
+      "hsmm_inner_f1": 0.4975
+    }
+  },
+  "latency_benchmark": {
+    "hmm_filter_latency_ms_per_frame": 0.0563,
+    "hsmm_filter_latency_ms_per_frame": 0.1071,
+    "hsmm_d_max": 120
+  }
+}

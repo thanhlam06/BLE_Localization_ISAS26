@@ -1,0 +1,52 @@
+{
+  "sphere": {
+    "n_cal_sessions": 15,
+    "raw_packets_cal": 56098,
+    "raw_packets_test": 37409,
+    "frames_1s_cal": 7140,
+    "frames_1s_test": 5546,
+    "n_gateways": 4,
+    "gateways": [
+      "bedroom",
+      "kitchen",
+      "living",
+      "stairs"
+    ],
+    "cal_missing_rate": 0.3915,
+    "test_missing_rate": 0.4734,
+    "cal_active_gw_mean": 2.434,
+    "test_active_gw_mean": 2.106,
+    "n_rooms_cal": 4,
+    "n_rooms_test": 4,
+    "common_rooms": [
+      "bedroom",
+      "kitchen",
+      "livingroom",
+      "stairs"
+    ],
+    "unseen_test_rooms": [],
+    "imbalance_ratio_cal": 1.04,
+    "imbalance_ratio_test": 4.81
+  },
+  "uji": {
+    "n_train": 19937,
+    "n_val": 1111,
+    "n_waps": 520,
+    "train_missing_rate": 0.9654,
+    "val_missing_rate": 0.9683,
+    "train_active_waps_mean": 17.99,
+    "val_active_waps_mean": 16.48,
+    "n_bf_train": 13,
+    "n_bf_val": 13,
+    "n_bf_common": 13,
+    "bf_imbalance_ratio_train": 2.86,
+    "val_spaceid_nonzero_count": 0,
+    "n_unique_spaces_train": 735,
+    "n_unique_spaces_val": 13,
+    "space_imbalance_ratio_train": 69.5,
+    "n_train_users": 18,
+    "n_val_users": 1,
+    "n_train_phones": 16,
+    "n_val_phones": 11
+  }
+}

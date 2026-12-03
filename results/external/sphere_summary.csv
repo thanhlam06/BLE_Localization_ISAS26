@@ -1,0 +1,6 @@
+experiment_id,n_params,macro_f1_mean,macro_f1_std,bal_acc_mean,overall_acc_mean,boundary_3s_acc_mean,jump_rate_mean
+SPH_0_Raw_CE,207684,0.849,0.0086,0.8654,0.9053,0.7134,0.0296
+SPH_1_MaskOnly_CE,207684,0.661,0.0018,0.687,0.7268,0.5473,0.0492
+SPH_2_BaseRCL,207684,0.8516,0.0098,0.8655,0.9052,0.7423,0.0251
+SPH_3_Concat_Dual_OOF,174116,0.8481,0.0099,0.8653,0.9048,0.7358,0.0277
+SPH_4_Full_CausalFilter,174116,0.8429,0.012,0.8594,0.9012,0.7045,0.02

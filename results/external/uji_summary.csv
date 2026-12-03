@@ -1,0 +1,9 @@
+task,experiment_id,n_params,macro_f1_mean,macro_f1_std,bal_acc_mean,overall_acc_mean
+UJI_TaskA_BuildingFloor,UJI_0_Raw520_CE,168717,0.8504,0.0153,0.855,0.8614
+UJI_TaskA_BuildingFloor,UJI_1_Mask520_CE,168717,0.8138,0.0044,0.8199,0.8261
+UJI_TaskA_BuildingFloor,UJI_2_Concat1040_CE,301837,0.8622,0.0036,0.8716,0.8735
+UJI_TaskA_BuildingFloor,UJI_3_Concat1040_SCE_Clip,301837,0.8699,0.0058,0.8785,0.8805
+UJI_TaskB_SpaceID_Chrono,UJI_0_Raw520_CE,261210,0.2239,0.0123,0.2372,0.2538
+UJI_TaskB_SpaceID_Chrono,UJI_1_Mask520_CE,261210,0.2066,0.0061,0.222,0.2435
+UJI_TaskB_SpaceID_Chrono,UJI_2_Concat1040_CE,394330,0.2404,0.0065,0.2553,0.2677
+UJI_TaskB_SpaceID_Chrono,UJI_3_Concat1040_SCE_Clip,394330,0.2323,0.0073,0.2484,0.2633

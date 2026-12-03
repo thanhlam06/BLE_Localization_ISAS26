@@ -1,0 +1,20 @@
+{
+  "Abl_4_Baseline_RCLNet": {
+    "n_params": 211221,
+    "fp32_size_kb": 831.5,
+    "int8_size_kb": 221.8,
+    "fp32_latency_ms": 2.012,
+    "int8_latency_ms": 4.081,
+    "filter_overhead_ms": 0.0,
+    "algorithmic_latency_s": 0.0
+  },
+  "Abl_7_Full_Proposed": {
+    "n_params": 181301,
+    "fp32_size_kb": 718.1,
+    "int8_size_kb": 199.1,
+    "fp32_latency_ms": 3.608,
+    "int8_latency_ms": 4.531,
+    "filter_overhead_ms": 0.0066,
+    "algorithmic_latency_s": 0.0
+  }
+}

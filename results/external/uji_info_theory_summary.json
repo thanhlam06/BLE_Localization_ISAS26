@@ -1,0 +1,12 @@
+{
+  "BF_sum_I_raw_bits": 7.303,
+  "BF_sum_I_mask_bits": 5.7911,
+  "BF_DPI_retention_ratio": 0.793,
+  "BF_CMI_split_reduction_pct": 78.52,
+  "BF_SNR_gain": 3.691,
+  "SP_sum_I_raw_bits": 18.3906,
+  "SP_sum_I_mask_bits": 9.3471,
+  "SP_DPI_retention_ratio": 0.5083,
+  "SP_CMI_phone_reduction_pct": 67.1,
+  "SP_SNR_gain": 1.545
+}

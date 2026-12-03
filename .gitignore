@@ -1,92 +1,38 @@
-# Private datasets: only the public input contract may be committed.
-/data/*
-!/data/README.md
-/Dataset/
-/datasets/
-/private_data/
-
-# Generated runs may contain row-level timestamps, labels, or predictions.
-/artifacts/*
-!/artifacts/best_results/
-/artifacts/best_results/*
-!/artifacts/best_results/optuna_xgb_45s_best_params.json
-!/artifacts/best_results/optuna_xgb_45s_reference_comparison.csv
-!/artifacts/best_results/optuna_xgb_45s_summary_best.csv
-**/*prediction*.csv
-**/*predictions*.csv
-
-# Curated public aggregate result only; other reports/figures are data-derived.
-/reports/*
-!/reports/best_results_summary.csv
-!/reports/dasel_matched_1s_3s/
-!/reports/dasel_matched_1s_3s/*.csv
-!/reports/legacy_1s_3s/
-!/reports/legacy_1s_3s/*.csv
-!/reports/legacy_1s_3s/*.md
-!/reports/strong_ml_1s_3s/
-!/reports/strong_ml_1s_3s/*.csv
-!/reports/strong_ml_1s_3s/*.json
-!/reports/strong_ml_1s_3s/*.md
-!/reports/strong_ml_1s_3s/*.png
-!/reports/project_analysis/
-!/reports/project_analysis/*.csv
-!/reports/project_analysis/*.json
-!/reports/project_analysis/*.md
-!/reports/project_analysis/*.png
-/figures/
-/docs/DATASET_EDA_INSIGHTS_REPORT.md
-
-# Executed research notebooks contain private outputs and local paths.
-/scripts/*.ipynb
-# Internal EDA builder depends on private cached predictions and parent paths.
-/scripts/build_eda_insights_report.py
-/.ipynb_checkpoints/
-**/.ipynb_checkpoints/
-
-# Secrets and local configuration.
-.env
-.env.*
-!.env.example
-*credentials*.json
-*secret*.json
-*.pem
-*.key
-
-# Python environments, caches, coverage, and build outputs.
-.venv/
-venv/
-env/
+# Python / Environment
 __pycache__/
 *.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
-build/
-dist/
+*$py.class
+.venv/
+venv/
 *.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
 
-# Large/generated data and model formats.
+# Raw & Intermediate Large Datasets (download via REPRODUCIBILITY.md)
+/data/
 *.zip
-*.parquet
-*.feather
-*.arrow
-*.npy
-*.npz
-*.keras
-*.h5
-*.hdf5
-*.pkl
-*.joblib
-*.onnx
+*.tar.gz
+full_timestamp_labeled_ble.csv
+tuple_cap8_labeled_ble.csv
+trainingData.csv
+validationData.csv
+freeliving.csv
+sphere_cal_1s.csv
+sphere_test_1s.csv
+
+# Heavy Binary Checkpoints, Logits & OOF Caches (>10 MB)
 *.pt
 *.pth
-*.ckpt
+*.pkl
+*.joblib
+*.npy
+*.npz
+results/predictions/
+results/checkpoints/
+results/oof_cache/
 
-# Temporary files and editor/OS noise.
-*.tmp
+# Logs & OS Artifacts
+logs/
 *.log
 .DS_Store
 Thumbs.db
-*.swp
